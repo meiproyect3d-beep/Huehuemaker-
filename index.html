@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Huehue Maker - Impresiones 3D, creatividad e innovación.">
+  <title>Huehue Maker | Impresiones 3D</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">HM</span><span>HUEHUE <b>MAKER</b><small>IMPRESIONES 3D</small></span></a>
+  <nav><a href="#galeria">Galería</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a><a class="admin-link" href="admin.html">Administrar ↗</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">DISEÑO · TECNOLOGÍA · CREATIVIDAD</span>
+      <h1>Ideas que toman<br><em>forma en 3D.</em></h1>
+      <p>Objetos personalizados, detalles únicos y creaciones hechas capa por capa.</p>
+      <a class="button" href="#galeria">Explorar trabajos <span>→</span></a>
+    </div>
+    <div class="hero-art" aria-label="Ilustración decorativa de impresión 3D">
+      <div class="orb orb-one"></div><div class="orb orb-two"></div>
+      <div class="cube"><div class="cube-top"></div><div class="cube-front">3D</div><div class="cube-side"></div></div>
+      <div class="art-caption">CREADO CON<br>PRECISIÓN</div>
+    </div>
+  </section>
+  <section class="intro" id="nosotros"><span class="eyebrow">HUEHUE · GUATEMALA</span><h2>Pequeñas piezas.<br><em>Grandes ideas.</em></h2><p>Descubre nuestros diseños y proyectos de impresión 3D. Cada pieza puede ser el comienzo de algo extraordinario.</p></section>
+  <section class="gallery-section" id="galeria">
+    <div class="section-heading"><div><span class="eyebrow">PORTAFOLIO</span><h2>Nuestros trabajos</h2></div><p>Fotografías y videos de nuestras creaciones.</p></div>
+    <div id="gallery" class="gallery"><div class="empty-state"><span>✳</span><h3>Próximamente, nuevas creaciones</h3><p>Estamos preparando la galería de Huehue Maker.</p></div></div>
+  </section>
+  <section class="contact" id="contacto"><span class="eyebrow">¿TIENES UNA IDEA?</span><h2>Hagámosla realidad.</h2><p>Escríbenos para cotizar tu próximo proyecto de impresión 3D.</p><a class="button button-light" id="whatsapp" href="https://wa.me/" target="_blank" rel="noopener">Contactar por WhatsApp →</a></section>
+</main>
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">HM</span><span>HUEHUE <b>MAKER</b><small>IMPRESIONES 3D</small></span></a><span>© <span id="year"></span> Huehue Maker · Hecho con creatividad.</span><div class="social"><a id="facebook" href="#" target="_blank" rel="noopener">Facebook</a><a id="instagram" href="#" target="_blank" rel="noopener">Instagram</a></div></footer>
+</body></html>
